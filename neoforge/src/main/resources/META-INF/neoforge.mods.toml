@@ -1,48 +1,44 @@
 modLoader = "javafml"
 loaderVersion = "*"
 license = "GPLv3"
-issueTrackerURL="https://github.com/anviaan/SodiumExtraInformation/issues"
+issueTrackerURL = "https://github.com/Ahmed1212344/SodiumChlorideExtraInformation"
 
 [[mods]]
-modId = "sodiumextrainformation"
-
+modId = "sodiumchloridextrainformation"
 version = "${version}"
-displayName = "Sodium Extra Information"
-
-logoFile = "sodiumextrainformation.png"
-
+displayName = "Sodium Chloride Extra Information"
+logoFile = "sodiumchloridextrainformation.png"
 authors = "anvian"
-
 description = '''
-A Sodium Extra addon that adds more in-game information.
+A Sodium and Chloride addon that adds more in-game information.
 '''
 
-[[dependencies.sodiumextrainformation]]
+[[dependencies.sodiumchloridextrainformation]]
 modId = "minecraft"
 type = "required"
 versionRange = "[1.21.1,1.21.2)"
 ordering = "NONE"
 side = "CLIENT"
 
-[[dependencies.sodiumextrainformation]]
+[[dependencies.sodiumchloridextrainformation]]
 modId = "sodium"
 type = "required"
 versionRange = "[0.8,)"
 ordering = "NONE"
 side = "CLIENT"
 
-[[dependencies.sodiumextrainformation]]
-modId = "sodium_extra"
+[[dependencies.sodiumchloridextrainformation]]
+modId = "chloride"
 type = "required"
-versionRange = "[0.8,)"
+versionRange = "*"
 ordering = "NONE"
 side = "CLIENT"
 
 [[mixins]]
-config = "sodiumextrainformation.mixins.json"
+config = "sodiumchloridextrainformation.mixins.json"
 
 [[mixins]]
-config = "sodiumextrainformation-neoforge.mixin.json"
+config = "sodiumchloridextrainformation-neoforge.mixin.json"
 
-[modproperties.sodiumextrainformation]
+[modproperties.sodiumchloridextrainformation]
 "sodium:config_api_user" = "net.anvian.sodiumextrainformation.client.SodiumExtraInformationConfig"

@@ -1,4 +1,4 @@
-package net.anvian.sodiumextrainformation.platform;
+package net.legendgamer.sodiumchloridextrainformation.platform;
 
 import net.neoforged.fml.loading.FMLLoader;
 

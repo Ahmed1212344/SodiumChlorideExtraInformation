@@ -1,5 +1,5 @@
 {
-  "package" : "net.anvian.sodiumextrainformation.mixin",
+  "package" : "net.legendgamer.sodiumchloridextrainformation.mixin",
   "required" : true,
   "compatibilityLevel" : "JAVA_17",
   "refmap" : "sodiumextrainformation.refmap.json",

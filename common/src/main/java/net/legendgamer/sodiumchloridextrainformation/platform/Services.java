@@ -1,6 +1,6 @@
-package net.anvian.sodiumextrainformation.platform;
+package net.legendgamer.sodiumchloridextrainformation.platform;
 
-import net.anvian.sodiumextrainformation.client.SodiumExtraInformationClientMod;
+import net.legendgamer.sodiumchloridextrainformation.client.SodiumChlorideExtraInformationClientMod;
 
 import java.util.ServiceLoader;
 
@@ -11,7 +11,7 @@ public class Services {
         final T loadedService = ServiceLoader.load(clazz)
                 .findFirst()
                 .orElseThrow(() -> new NullPointerException("Failed to load service for " + clazz.getName()));
-        SodiumExtraInformationClientMod.logger().debug("Loaded {} for service {}", loadedService, clazz);
+        SodiumChlorideExtraInformationClientMod.logger().debug("Loaded {} for service {}", loadedService, clazz);
         return loadedService;
     }
 }

@@ -1,10 +1,10 @@
-package net.anvian.sodiumextrainformation.util;
+package net.legendgamer.sodiumchloridextrainformation.util;
 
-import net.anvian.sodiumextrainformation.client.SodiumExtraInformationClientMod;
+import net.legendgamer.sodiumchloridextrainformation.client.SodiumChlorideExtraInformationClientMod;
 import org.slf4j.Logger;
 
 public class SessionManager {
-    private static final Logger LOGGER = SodiumExtraInformationClientMod.logger();
+    private static final Logger LOGGER = SodiumChlorideExtraInformationClientMod.logger();
 
     private long sessionStartTime;
     private long totalTimePlayed;

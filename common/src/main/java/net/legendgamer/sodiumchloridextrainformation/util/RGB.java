@@ -1,4 +1,4 @@
-package net.anvian.sodiumextrainformation.util;
+package net.legendgamer.sodiumchloridextrainformation.util;
 
 public class RGB {
     int r, g, b;

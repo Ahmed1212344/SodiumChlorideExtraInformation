@@ -1,6 +1,6 @@
 plugins {
     id("java")
-    id("fabric-loom") version ("1.16.1") apply (false)
+    id("fabric-loom") version ("1.17.21") apply (false)
 }
 
 extra.set("MINECRAFT_VERSION", "1.21.1")
@@ -12,14 +12,13 @@ extra.set("FABRIC_API_VERSION", "0.116.12+1.21.1")
 extra.set("PARCHMENT_VERSION", null)
 
 // https://semver.org/
-extra.set("MAVEN_GROUP", "net.anvian.sodiumextrainformation")
-extra.set("ARCHIVE_NAME", "SodiumExtraInformation")
+extra.set("MAVEN_GROUP", "net.anvian.sodiumchloridextrainformation")
+extra.set("ARCHIVE_NAME", "sodiumchloridextrainformation")
 extra.set("MOD_VERSION", "2.7.0")
 extra.set("SODIUM_VERSION", "0.8.12+mc1.21.1")
-extra.set("SODIUM_EXTRA_VERSION", "mc1.21.1-0.9.1")
 extra.set("MODMENU_VERSION", "11.0.3")
 
-extra.set("ANVIANS_LIB", "1.4.1")
+//extra.set("ANVIANS_LIB", "1.4.2")
 
 extra.set("COMPATIBLE_VERSIONS", "[1.21.1, 1.21.2)")
 
@@ -50,6 +49,9 @@ subprojects {
         maven("https://api.modrinth.com/maven")
         maven("https://libraries.minecraft.net")
         maven("https://repo.repsy.io/mvn/anvian/anvians-lib")
+        maven("https://jitpack.io") {
+            content { includeGroup("com.github.SrRapero720") }
+        }
     }
 
     base {
@@ -74,8 +76,8 @@ subprojects {
                 artifactId = "${project.name}-$minecraftVersion"
             }
         }
-
         repositories {
+
             maven {
                 name = "Reposilite"
                 url = uri(
@@ -91,6 +93,10 @@ subprojects {
                     password = (project.findProperty("reposilite.token") as String?)
                         ?: System.getenv("REPOSILITE_TOKEN")
                 }
+            }
+            maven {
+                url = uri("https://jitpack.io")
+                content { includeGroup ("com.github.SrRapero720") }
             }
         }
     }

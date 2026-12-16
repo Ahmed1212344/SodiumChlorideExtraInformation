@@ -3,7 +3,7 @@ import net.fabricmc.loom.task.AbstractRemapJarTask
 plugins {
     id("java")
     id("idea")
-    id("fabric-loom") version "1.16.1"
+    id("fabric-loom") version "1.17.21"
 }
 
 val MINECRAFT_VERSION = rootProject.extra["MINECRAFT_VERSION"] as String
@@ -12,8 +12,7 @@ val FABRIC_LOADER_VERSION = rootProject.extra["FABRIC_LOADER_VERSION"] as String
 val FABRIC_API_VERSION = rootProject.extra["FABRIC_API_VERSION"] as String
 
 val SODIUM_VERSION = rootProject.extra["SODIUM_VERSION"] as String
-val SODIUM_EXTRA_VERSION = rootProject.extra["SODIUM_EXTRA_VERSION"] as String
-val ANVIANS_LIB = rootProject.extra["ANVIANS_LIB"] as String
+//val ANVIANS_LIB = rootProject.extra["ANVIANS_LIB"] as String
 
 // This trick hides common tasks in the IDEA list.
 tasks.configureEach {
@@ -44,8 +43,8 @@ dependencies {
     addDependentFabricModule("fabric-rendering-data-attachment-v1")
 
     add("modImplementation", "net.caffeinemc:sodium-fabric:$SODIUM_VERSION")
-    add("modImplementation", "maven.modrinth:sodium-extra:$SODIUM_EXTRA_VERSION+fabric")
-    add("modImplementation", "net.anvian.anvianslib:anvianslib-common-1.21:$ANVIANS_LIB")
+    add("modImplementation", "maven.modrinth:anvians-lib:AqotrEdS")
+    add("modImplementation", "com.github.SrRapero720:chloride:2.0.3-fabric-1.21.1")
 }
 
 tasks.withType<AbstractRemapJarTask>().forEach {

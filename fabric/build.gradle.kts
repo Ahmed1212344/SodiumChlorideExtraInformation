@@ -1,7 +1,7 @@
 plugins {
     id("java")
     id("idea")
-    id("fabric-loom") version ("1.16.1")
+    id("fabric-loom") version ("1.17.21")
 }
 
 val MINECRAFT_VERSION = rootProject.extra["MINECRAFT_VERSION"] as String
@@ -11,11 +11,10 @@ val FABRIC_API_VERSION = rootProject.extra["FABRIC_API_VERSION"] as String
 val MOD_VERSION = rootProject.extra["MOD_VERSION"] as String
 
 val SODIUM_VERSION = rootProject.extra["SODIUM_VERSION"] as String
-val SODIUM_EXTRA_VERSION = rootProject.extra["SODIUM_EXTRA_VERSION"] as String
 val MODMENU_VERSION = rootProject.extra["MODMENU_VERSION"] as String
 val ARCHIVE_NAME = rootProject.extra["ARCHIVE_NAME"] as String
 
-val ANVIANS_LIB = rootProject.extra["ANVIANS_LIB"] as String
+//val ANVIANS_LIB = rootProject.extra["ANVIANS_LIB"] as String
 
 base {
     archivesName.set("$ARCHIVE_NAME-fabric")
@@ -23,6 +22,9 @@ base {
 
 repositories {
     maven("https://maven.terraformersmc.com/")
+    maven("https://jitpack.io") {
+        content { includeGroup("com.github.SrRapero720") }
+    }
 }
 
 dependencies {
@@ -38,9 +40,9 @@ dependencies {
 
     compileOnly(project(":common"))
     add("modImplementation", "net.caffeinemc:sodium-fabric:$SODIUM_VERSION")
-    add("modImplementation", "maven.modrinth:sodium-extra:$SODIUM_EXTRA_VERSION+fabric")
     add("modLocalRuntime", "com.terraformersmc:modmenu:$MODMENU_VERSION")
-    add("modImplementation", "net.anvian.anvianslib:anvianslib-fabric-1.21:$ANVIANS_LIB")
+    add("modImplementation", "maven.modrinth:anvians-lib:AqotrEdS")
+    add("modImplementation", "com.github.SrRapero720:chloride:2.0.3-fabric-1.21.1")
 }
 
 tasks.test {

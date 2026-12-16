@@ -10,10 +10,9 @@ val NEOFORGE_VERSION = rootProject.extra["NEOFORGE_VERSION"] as String
 val MOD_VERSION = rootProject.extra["MOD_VERSION"] as String
 
 val SODIUM_VERSION = rootProject.extra["SODIUM_VERSION"] as String
-val SODIUM_EXTRA_VERSION = rootProject.extra["SODIUM_EXTRA_VERSION"] as String
 val ARCHIVE_NAME = rootProject.extra["ARCHIVE_NAME"] as String
 
-val ANVIANS_LIB = rootProject.extra["ANVIANS_LIB"] as String
+//val ANVIANS_LIB = rootProject.extra["ANVIANS_LIB"] as String
 
 base {
     archivesName = "$ARCHIVE_NAME-neoforge"
@@ -24,6 +23,9 @@ repositories {
     maven("https://maven.neoforged.net/releases/")
     maven("https://maven.caffeinemc.net/releases")
     maven("https://maven.caffeinemc.net/snapshots")
+    maven("https://jitpack.io") {
+        content { includeGroup("com.github.SrRapero720") }
+    }
 
     exclusiveContent {
         forRepository {
@@ -91,9 +93,8 @@ dependencies {
     compileOnly(project(":common"))
     implementation("net.caffeinemc:sodium-neoforge-mod:$SODIUM_VERSION")
     compileOnly("net.caffeinemc:sodium-neoforge-api:${SODIUM_VERSION}")
-    implementation("maven.modrinth:sodium-extra:$SODIUM_EXTRA_VERSION+neoforge")
-
-    implementation("net.anvian.anvianslib:anvianslib-neoforge-1.21:${ANVIANS_LIB}")
+    implementation("com.github.SrRapero720:chloride:2.0.3-neoforge-1.21.1")
+    implementation("maven.modrinth:anvians-lib:XjDQpd47")
 }
 
 // NeoGradle compiles the game, but we don't want to add our common code to the game's code

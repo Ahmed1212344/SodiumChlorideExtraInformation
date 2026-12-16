@@ -1,47 +1,43 @@
 {
   "schemaVersion": 1,
-  "id": "sodiumextrainformation",
+  "id": "sodiumchloridextrainformation",
   "version": "${version}",
-  "name": "Sodium Extra Information",
-  "description": "A Sodium Extra addon that adds more in-game information.",
+  "name": "Sodium Chloride Extra Information",
+  "description": "A Sodium and Chloride addon that adds more in-game information.",
   "authors": [
     "anvian"
   ],
   "contact": {
-    "homepage": "https://modrinth.com/mod/sodium-extra-information",
-    "sources": "https://github.com/anviaan/SodiumExtraInformation",
-    "issues": "https://github.com/anviaan/SodiumExtraInformation/issues"
+    "homepage": "https://modrinth.com",
+    "sources": "https://github.com/Ahmed1212344/SodiumChlorideExtraInformation",
+    "issues": "https://github.com/Ahmed1212344/SodiumChlorideExtraInformation"
   },
   "license": "LGPLv3",
-  "icon": "sodiumextrainformation.png",
+  "icon": "sodiumchloridextrainformation.png",
   "environment": "client",
   "entrypoints": {
     "client": [
-      "net.anvian.sodiumextrainformation.client.SodiumExtraInformationClientFabricMod"
+      "net.legendgamer.sodiumchloridextrainformation.client.SodiumExtraInformationClientFabricMod"
     ],
     "sodium:config_api_user": [
-      "net.anvian.sodiumextrainformation.client.SodiumExtraInformationConfig"
+      "net.legendgamer.sodiumchloridextrainformation.client.SodiumChloridExtraInformationConfig"
     ]
   },
   "custom": {
     "modmenu": {
       "parent": {
         "id": "sodium"
-      },
-      "links": {
-        "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium-extra-information",
-        "modmenu.modrinth": "https://modrinth.com/mod/sodium-extra-information"
       }
     }
   },
-  "accessWidener": "sodiumextrainformation.accesswidener",
+  "accessWidener": "sodiumchloridextrainformation.accesswidener",
   "mixins": [
-    "sodiumextrainformation.mixins.json"
+    "sodiumchloridextrainformation.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.16",
     "sodium": ">=0.8",
-    "sodium-extra": ">=0.8",
+    "chloride": "*",
     "minecraft": ">=1.21.1"
   },
   "breaks": {
