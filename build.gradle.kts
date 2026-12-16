@@ -12,7 +12,7 @@ extra.set("FABRIC_API_VERSION", "0.116.12+1.21.1")
 extra.set("PARCHMENT_VERSION", null)
 
 // https://semver.org/
-extra.set("MAVEN_GROUP", "net.anvian.sodiumchloridextrainformation")
+extra.set("MAVEN_GROUP", "net.legendgamer.sodiumchloridextrainformation")
 extra.set("ARCHIVE_NAME", "sodiumchloridextrainformation")
 extra.set("MOD_VERSION", "2.7.0")
 extra.set("SODIUM_VERSION", "0.8.12+mc1.21.1")

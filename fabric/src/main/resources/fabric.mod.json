@@ -20,7 +20,7 @@
       "net.legendgamer.sodiumchloridextrainformation.client.SodiumExtraInformationClientFabricMod"
     ],
     "sodium:config_api_user": [
-      "net.legendgamer.sodiumchloridextrainformation.client.SodiumChloridExtraInformationConfig"
+      "net.legendgamer.sodiumchloridextrainformation.client.SodiumChlorideExtraInformationConfig"
     ]
   },
   "custom": {
