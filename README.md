@@ -25,7 +25,7 @@ Sodium Chloride Extra Information is a client-side Mode for Minecraft which adds
 
 1. Go to Options -> Video Settings -> Chloride -> Overlay
 
-2. Scroll down past the built-in options under runnin
+2. Scroll down past the built-in options under running
 
 3. Turn on what you want.
 
