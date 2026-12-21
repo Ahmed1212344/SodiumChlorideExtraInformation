@@ -1,32 +1,34 @@
-# What is Sodium Extra Information?
+# What is Sodium Chloride Extra Information?
 
-Sodium Extra Information is a mod for Minecraft that adds extra information to the Sodium Extra mod. This mod is also a
-client-side mod, meaning that it only needs to be installed on the client side.
+Sodium Chloride Extra Information is a client-side Mode for Minecraft which adds extra HUD info into the (Sodium) Chloride’s Overlays. Since this is client-side only, there is no need to install this on a server.
 
 ## Features
 
-- **Change the color of the text**
+- **Per-option customisation of colour (hex), (horizontal, vertical alignment), X/Y screen margins, transparency, and highlight (colour & light) when changing for each individual stat.**
 
-- Show Local Time
-- Show World Time (days)
-- Show Session Time
-- Show Memory Usage
-- Show Memory Usage Extended
-- Show Entity Count
-- Show Rendered Entity Count
-- Show Biome
+• Show local time (12hr / 24hr).
+• Show world-time (how many days in World).
+• Show session-time.
+• Show memory usage / show memory usage extended (MB used / max MB).
+• Show total entity count.
+• Show rendered entity count.
 
 ![Feature example]()
 
 ## How to activate the features?
 
-1. Go to options
-2. Go to Video Settings
-3. Go to extra menu from Sodium Extra
-4. Scroll down to the options below
-5. Enable the features you want to use
+1. Go to Options -> Video Settings -> Chloride -> Overlay
+2. Scroll down past the built-in options under runnin 
+3. Turn on what you want.
+
+## Requirements
+
+• Minecraft (1.21.1)
+• Sodium
+• (Sodium) Chloride
+• Fabric API (if using fabric)
 
 ### Issues or Suggestions
 
 If you have any issues or suggestions, please create an issue on
-the [GitHub repository]()
+the [GitHub repository](https://github.com/Ahmed1212344/SodiumChlorideExtraInformation/issues)
