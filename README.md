@@ -7,26 +7,38 @@ Sodium Chloride Extra Information is a client-side Mode for Minecraft which adds
 - **Per-option customisation of colour (hex), (horizontal, vertical alignment), X/Y screen margins, transparency, and highlight (colour & light) when changing for each individual stat.**
 
 • Show local time (12hr / 24hr).
+
 • Show world-time (how many days in World).
+
 • Show session-time.
+
 • Show memory usage / show memory usage extended (MB used / max MB).
+
 • Show total entity count.
+
 • Show rendered entity count.
+
 
 ![Feature example]()
 
 ## How to activate the features?
 
 1. Go to Options -> Video Settings -> Chloride -> Overlay
-2. Scroll down past the built-in options under runnin 
+
+2. Scroll down past the built-in options under runnin
+
 3. Turn on what you want.
 
 ## Requirements
 
 • Minecraft (1.21.1)
+
 • Sodium
+
 • (Sodium) Chloride
+
 • Fabric API (if using fabric)
+
 
 ### Issues or Suggestions
 
