@@ -44,3 +44,4 @@ Sodium Chloride Extra Information is a client-side Mode for Minecraft which adds
 
 If you have any issues or suggestions, please create an issue on
 the [GitHub repository](https://github.com/Ahmed1212344/SodiumChlorideExtraInformation/issues)
+### All Credit to @anviaan
